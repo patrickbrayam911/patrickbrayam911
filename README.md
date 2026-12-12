@@ -8,10 +8,8 @@
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://patrick-borges.vercel.app)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/554187246128)
-<!-- Para mostrar LinkedIn e e-mail, tire o comentário e troque SEU_LINKEDIN e SEU_EMAIL:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU_LINKEDIN)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patrick-borges-48641935a)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rodriguez.borge999@gmail.com)
 
 </div>
 
