@@ -46,6 +46,19 @@ Também estou me especializando em **Engenharia de IA e agentes de IA**, criando
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://patrickbrayam911.github.io/MUNDO-3D/"><img src="https://raw.githubusercontent.com/patrickbrayam911/MUNDO-3D/HEAD/public/og-image.png" alt="Mundo 3D: uma página que se navega como um voo" /></a>
+      <h3>🌍 Mundo 3D · página com voo de câmera</h3>
+      <p>Rolar a página pilota uma câmera que voa, sem cortes, por cinco ilhas em miniatura geradas com IA. Tem versão própria para celular, com vídeos em 9:16.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vídeo%20com%20IA-8B5CF6?style=flat" />
+      </p>
+      <a href="https://patrickbrayam911.github.io/MUNDO-3D/">🔗 Ver site</a> · <a href="https://github.com/patrickbrayam911/MUNDO-3D">📂 Código</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://patrickbrayam911.github.io/PET-SHOP/"><img src="https://raw.githubusercontent.com/patrickbrayam911/PET-SHOP/HEAD/docs/screenshots/fachada.jpg" alt="Patas & Afeto" /></a>
       <h3>🐶 Patas & Afeto · Pet Shop</h3>
@@ -137,7 +150,7 @@ Também estou me especializando em **Engenharia de IA e agentes de IA**, criando
   </tr>
 </table>
 
-> Os projetos de Pet Shop, Concessionária, Barbearia, Estética, Energia Solar, Hamburgueria e Advocacia usam marcas **fictícias** e foram criados para o portfólio. Cada um pode ser adaptado ao seu negócio. O estúdio de pilates é um site real, mostrado de forma anonimizada para proteger a cliente.
+> Os projetos de Pet Shop, Concessionária, Barbearia, Estética, Energia Solar, Hamburgueria e Advocacia usam marcas **fictícias** e foram criados para o portfólio. Cada um pode ser adaptado ao seu negócio. O Mundo 3D é uma demonstração de página 3D. O estúdio de pilates é um site real, mostrado de forma anonimizada para proteger a cliente.
 
 ---
 
